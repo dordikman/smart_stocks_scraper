@@ -65,7 +65,7 @@ class EmbeddingClient:
         logger.info(f"Initializing Google Gemini Embedding Client with model {self.model}")
         genai.configure(api_key=self.api_key)
         self.provider = "gemini"
-        self.dummy_dim = 768  # Usually 768 for embedding-001
+        # self.dummy_dim = 768  # usually 768 for embedding-001
 
     def embed_text(self, text: str) -> list[float]:
         """
